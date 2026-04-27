@@ -1,2 +1,1 @@
-# Aprendizado
-anotações do que eu aprendo sobre programação.
+URL é um nome sofisticado para link.
